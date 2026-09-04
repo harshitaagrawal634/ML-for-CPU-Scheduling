@@ -1,0 +1,3259 @@
+2025-04-09 02:36:56 - GCC Error - ls_98799_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 98799
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:56 - GCC Error - ls_24452_-15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 24452
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:36:56 - GCC Error - ls_13247_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 13247
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 3
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:56 - GCC Error - ls_83097_2: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 83097
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 2
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:56 - GCC Error - ls_25800_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 25800
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:56 - GCC Error - ls_15740_-6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 15740
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -6
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:56 - GCC Error - ls_30266_1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 30266
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_98989_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 98989
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_13874_-1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 13874
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_49073_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 49073
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -8
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_26833_12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 26833
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_31180_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 31180
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 15
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_44565_9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 44565
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_10012_17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 10012
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_26107_-5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 26107
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -5
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_54496_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 54496
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -11
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_18833_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 18833
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_59088_7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 59088
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_10469_-15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 10469
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:36:57 - GCC Error - ls_75848_9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 75848
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_26748_12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 26748
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_90665_13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 90665
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_23422_-18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 23422
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_23416_-7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 23416
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_81093_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 81093
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -11
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_37136_13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 37136
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_1246_4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 1246
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_9296_0: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 9296
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 0
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_61580_17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 61580
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_68226_10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 68226
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 10
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_77861_5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 77861
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 5
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_15447_13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 15447
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_5690_-10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 5690
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -10
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:58 - GCC Error - ls_55554_-1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 55554
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_60034_-18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 60034
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_83378_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 83378
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 3
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_68846_13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 68846
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_25461_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 25461
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 16
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_32422_-3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 32422
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -3
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_24430_5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 24430
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 5
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_43598_14: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 43598
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 14
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_61225_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 61225
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -8
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_38229_1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 38229
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_83721_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 83721
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 16
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_1220_4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 1220
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_84755_11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 84755
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 11
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_71564_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 71564
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:36:59 - GCC Error - ls_35011_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 35011
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 16
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_60217_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 60217
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -8
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_18764_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 18764
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 16
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_34210_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 34210
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -11
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_80324_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 80324
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_33383_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 33383
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_80385_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 80385
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 15
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_2930_-18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 2930
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_62005_-14: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 62005
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -14
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_8617_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 8617
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_21134_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 21134
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_73036_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 73036
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 6
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_43034_17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 43034
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_64948_-5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 64948
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -5
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_73954_7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 73954
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:00 - GCC Error - ls_8686_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 8686
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -8
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_85648_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 85648
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 15
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_57497_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 57497
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -8
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_25536_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 25536
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_62965_9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 62965
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_7314_9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 7314
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_93995_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 93995
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -11
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_46366_13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 46366
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_64708_10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 64708
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 10
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_54643_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 54643
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_21133_4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 21133
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_51881_-1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 51881
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_57083_14: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 57083
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 14
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_4270_-14: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 4270
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -14
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_62427_-7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 62427
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:01 - GCC Error - ls_13841_13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 13841
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_70374_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 70374
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_15378_-1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 15378
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_31481_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 31481
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 6
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_64639_18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 64639
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_63181_-15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 63181
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_34676_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 34676
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_61477_-19: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 61477
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -19
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_86160_19: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 86160
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 19
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_97132_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 97132
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 15
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_75904_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 75904
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_24282_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 24282
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -13
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_98489_-16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 98489
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -16
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_79442_-15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 79442
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_58894_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 58894
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 3
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:02 - GCC Error - ls_2921_12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 2921
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_7600_8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 7600
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 8
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_53357_-7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 53357
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_45088_-9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 45088
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_22877_-3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 22877
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -3
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_56218_17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 56218
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_56653_14: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 56653
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 14
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_35126_-2: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 35126
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -2
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_74418_-10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 74418
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -10
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_57420_10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 57420
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 10
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_38996_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 38996
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -11
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_32973_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 32973
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_67792_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 67792
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 6
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_24551_-14: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 24551
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -14
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_10285_7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 10285
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:03 - GCC Error - ls_49926_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 49926
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 6
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_45517_-18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 45517
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_83087_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 83087
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 3
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_75259_-2: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 75259
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -2
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_42907_-5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 42907
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -5
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_76366_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 76366
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_48957_11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 48957
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 11
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_85633_12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 85633
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_72119_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 72119
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 6
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_44464_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 44464
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 16
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_51367_7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 51367
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_13470_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 13470
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_38432_-1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 38432
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_33805_17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 33805
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_2947_17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 2947
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:04 - GCC Error - ls_34959_8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 34959
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 8
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_59047_1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 59047
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_16503_10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 16503
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 10
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_49950_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 49950
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 3
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_70079_1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 70079
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_31016_1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 31016
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_41168_-18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 41168
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_55419_-16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 55419
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -16
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_25393_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 25393
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 3
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_87019_-20: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 87019
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -20
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_49787_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 49787
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_16284_18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 16284
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_72930_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 72930
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 15
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_81954_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 81954
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 15
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_62589_10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 62589
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 10
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:05 - GCC Error - ls_50109_9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 50109
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_58350_5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 58350
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 5
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_61572_-6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 61572
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -6
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_30113_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 30113
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_32485_-18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 32485
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_94902_19: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 94902
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 19
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_71591_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 71591
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -11
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_80714_-7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 80714
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_14469_-6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 14469
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -6
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_99513_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 99513
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_3566_2: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 3566
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 2
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_65554_-1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 65554
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_12696_-15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 12696
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_82045_-5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 82045
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -5
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_94615_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 94615
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 16
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:06 - GCC Error - ls_11192_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 11192
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -12
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_31551_2: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 31551
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 2
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_27172_-5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 27172
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -5
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_47510_4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 47510
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_71717_-19: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 71717
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -19
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_78002_-18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 78002
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_84149_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 84149
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_15855_7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 15855
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_50513_-15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 50513
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_61581_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 61581
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 6
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_15454_10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 15454
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 10
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_95038_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 95038
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_14847_-18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 14847
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_40750_1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 40750
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_11970_0: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 11970
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 0
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:07 - GCC Error - ls_1555_-2: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 1555
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -2
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_29082_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 29082
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 3
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_77668_-7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 77668
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_31451_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 31451
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 16
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_40058_-9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 40058
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_37237_7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 37237
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 7
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_35880_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 35880
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_39814_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 39814
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 15
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_86344_4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 86344
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 4
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_1989_18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 1989
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 18
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_48796_5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 48796
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 5
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_56637_2: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 56637
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 2
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_72628_-9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 72628
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_98588_17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 98588
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 17
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:08 - GCC Error - ls_37564_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 37564
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 3
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:09 - GCC Error - ls_61587_-1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 61587
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE -1
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:37:09 - GCC Error - ls_57112_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 57112
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:7: note: this is the location of the previous definition
+    7 | #define INPUT_SIZE 9857
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: warning: "NICE_VALUE" redefined
+   10 | #define NICE_VALUE 15
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define NICE_VALUE -15
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_98799_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 98799
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_24452_-15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 24452
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_13247_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 13247
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_83097_2: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 83097
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_25800_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 25800
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_15740_-6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 15740
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_30266_1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 30266
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_98989_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 98989
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_13874_-1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 13874
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_49073_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 49073
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_26833_12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 26833
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:23 - GCC Error - ls_31180_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 31180
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:24 - GCC Error - ls_44565_9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 44565
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:24 - GCC Error - ls_10012_17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 10012
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:24 - GCC Error - ls_26107_-5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 26107
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:24 - GCC Error - ls_54496_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 54496
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:24 - GCC Error - ls_18833_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 18833
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:24 - GCC Error - ls_59088_7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 59088
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:24 - GCC Error - ls_10469_-15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 10469
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:24 - GCC Error - ls_75848_9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 75848
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:24 - GCC Error - ls_26748_12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 26748
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:44 - GCC Error - ls_98799_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 98799
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_24452_-15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 24452
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_13247_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 13247
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_83097_2: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 83097
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_25800_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 25800
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_15740_-6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 15740
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_30266_1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 30266
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_98989_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 98989
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_13874_-1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 13874
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_49073_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 49073
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_26833_12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 26833
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_31180_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 31180
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_44565_9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 44565
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_10012_17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 10012
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:45 - GCC Error - ls_26107_-5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 26107
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:46 - GCC Error - ls_54496_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 54496
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:46 - GCC Error - ls_18833_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 18833
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:38:46 - GCC Error - ls_59088_7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 59088
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_70932_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 70932
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_51392_-3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 51392
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_89933_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 89933
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_31680_0: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 31680
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_3002_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 3002
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_52561_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 52561
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_92148_-3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 92148
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_14239_8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 14239
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_47971_5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 47971
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_91417_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 91417
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_34352_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 34352
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:48 - GCC Error - ls_38811_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 38811
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_34807_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 34807
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_39042_10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 39042
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_43148_-6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 43148
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_37446_12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 37446
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_80349_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 80349
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_32174_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 32174
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_61282_9: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 61282
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_57938_18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 57938
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_65655_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 65655
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_9883_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 9883
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_55247_1: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 55247
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:39:49 - GCC Error - ls_28503_11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 28503
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:19 - GCC Error - ls_70932_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 70932
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:19 - GCC Error - ls_51392_-3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 51392
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_89933_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 89933
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_31680_0: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 31680
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_3002_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 3002
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_52561_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 52561
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_92148_-3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 92148
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_14239_8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 14239
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_47971_5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 47971
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_91417_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 91417
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_34352_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 34352
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_38811_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 38811
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_34807_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 34807
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_39042_10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 39042
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:20 - GCC Error - ls_43148_-6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 43148
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:21 - GCC Error - ls_37446_12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 37446
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:21 - GCC Error - ls_80349_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 80349
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:21 - GCC Error - ls_32174_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:9: warning: "INPUT_SIZE" redefined
+    9 | #define INPUT_SIZE 32174
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:8: note: this is the location of the previous definition
+    8 | #define INPUT_SIZE 9857
+      | 
+
+2025-04-09 02:42:42 - GCC Error - ls_70932_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -13
+      | 
+
+2025-04-09 02:42:42 - GCC Error - ls_51392_-3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -3
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_89933_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 6
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_31680_0: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 0
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_3002_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -17
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_52561_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -4
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_92148_-3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -3
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_14239_8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 8
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_47971_5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 5
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_91417_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -4
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_34352_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -11
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_38811_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -8
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_34807_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 16
+      | 
+
+2025-04-09 02:42:43 - GCC Error - ls_39042_10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 10
+      | 
+
+2025-04-09 02:43:35 - GCC Error - ls_70932_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -13
+      | 
+
+2025-04-09 02:43:35 - GCC Error - ls_51392_-3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -3
+      | 
+
+2025-04-09 02:43:35 - GCC Error - ls_89933_6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 6
+      | 
+
+2025-04-09 02:43:35 - GCC Error - ls_31680_0: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 0
+      | 
+
+2025-04-09 02:43:35 - GCC Error - ls_3002_-17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -17
+      | 
+
+2025-04-09 02:43:35 - GCC Error - ls_52561_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -4
+      | 
+
+2025-04-09 02:43:35 - GCC Error - ls_92148_-3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -3
+      | 
+
+2025-04-09 02:43:35 - GCC Error - ls_14239_8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 8
+      | 
+
+2025-04-09 02:43:35 - GCC Error - ls_47971_5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 5
+      | 
+
+2025-04-09 02:43:35 - GCC Error - ls_91417_-4: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -4
+      | 
+
+2025-04-09 02:43:36 - GCC Error - ls_34352_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -11
+      | 
+
+2025-04-09 02:43:36 - GCC Error - ls_38811_-8: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -8
+      | 
+
+2025-04-09 02:43:36 - GCC Error - ls_34807_16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 16
+      | 
+
+2025-04-09 02:43:36 - GCC Error - ls_39042_10: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 10
+      | 
+
+2025-04-09 02:43:36 - GCC Error - ls_43148_-6: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -6
+      | 
+
+2025-04-09 02:43:36 - GCC Error - ls_37446_12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 12
+      | 
+
+2025-04-09 02:43:36 - GCC Error - ls_80349_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -11
+      | 
+
+2025-04-09 02:43:36 - GCC Error - ls_32174_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 15
+      | 
+
+2025-04-09 02:43:40 - GCC Error - ls_84596_-5: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -5
+      | 
+
+2025-04-09 02:43:40 - GCC Error - ls_85931_-16: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -16
+      | 
+
+2025-04-09 02:43:40 - GCC Error - ls_38100_18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 18
+      | 
+
+2025-04-09 02:43:40 - GCC Error - ls_35105_15: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 15
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_83222_18: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 18
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_93005_-7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -7
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_49635_17: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 17
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_86067_-7: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -7
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_42576_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 3
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_41083_-13: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -13
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_59963_-14: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -14
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_58159_-20: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -20
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_48141_-11: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -11
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_92183_-12: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE -12
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_54939_3: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 3
+      | 
+
+2025-04-09 02:43:41 - GCC Error - ls_21169_0: /home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:12: warning: "NICE_VALUE" redefined
+   12 | #define NICE_VALUE 9
+      | 
+/home/g_sus/Desktop/MLProcessSched/individual_programs/programs/ls.c:10: note: this is the location of the previous definition
+   10 | #define NICE_VALUE 0
+      | 
+
